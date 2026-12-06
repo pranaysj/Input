@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4baa80879a0724b4d8d574a9b03fa3de, type: 3}
+  m_Name: TouchInputConfig
+  m_EditorClassIdentifier: ModularInput.Runtime::ModularInput.TouchInputConfig
+  EnabledGestures: -1
+  EnableTouchSimulationInEditor: 1
+  IgnoreTouchesStartingOverUI: 1
+  FallbackDpi: 160
+  SuppressSingleTouchDuringMultiTouch: 1
+  SuppressTapAfterDragOrHold: 1
+  TapMaxDuration: 0.25
+  TapMaxMovementInches: 0.12
+  MultiTapMaxInterval: 0.3
+  MultiTapMaxDistanceInches: 0.25
+  DelaySingleTapForDoubleTap: 0
+  MaxMultiTapCount: 3
+  HoldMinDuration: 0.45
+  HoldMaxMovementInches: 0.12
+  HoldRepeatInterval: 0
+  TapAndDragMaxGap: 0.3
+  TapAndDragMaxTapDistanceInches: 0.25
+  DragMinDistanceInches: 0.08
+  CancelDragOnMultiTouch: 1
+  SwipeMinDistanceInches: 0.35
+  SwipeMaxDuration: 0.45
+  SwipeMinVelocityInchesPerSec: 1.5
+  EdgeMarginInches: 0.25
+  EdgeSwipeMinDistanceInches: 0.35
+  StrokeMinSampleDistanceInches: 0.05
+  StrokeMaxPoints: 256
+  PinchActivationThresholdInches: 0.08
+  PinchMinDistanceDeltaInches: 0.01
+  RotateActivationThresholdDegrees: 5
+  RotateMinDeltaDegrees: 0.2
+  TwoFingerPanMinDistanceInches: 0.08
+  TwoFingerPanMaxDivergenceAngle: 60
+  MultiFingerTapMaxSyncSkew: 0.12
+  MultiFingerTapMaxDuration: 0.3
+  MultiFingerTapMaxMovementInches: 0.15
+  MultiFingerSwipeMaxSyncSkew: 0.15
+  MultiFingerSwipeMinDistanceInches: 0.35
+  MultiFingerSwipeMaxDuration: 0.5
+  MultiFingerSwipeMaxAngleSpread: 55
+  MultiFingerHoldMinDuration: 0.45
+  MultiFingerHoldMaxMovementInches: 0.15
+  MultiFingerHoldMaxSyncSkew: 0.15
